@@ -1,4 +1,4 @@
-# Hospital Admission & Discharge Clustering + RL (Template Project)
+# Hospital Admission & Discharge Clustering + RL 
 
 This project performs **unsupervised clustering** on a healthcare dataset and
 provides a simple **reinforcement learning-style environment** to experiment
